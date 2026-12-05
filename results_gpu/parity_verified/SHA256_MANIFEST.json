@@ -1,0 +1,14 @@
+{
+  "env_info.json": {
+    "bytes": 495,
+    "sha256": "11c61a9f26a7314860b5a33588d7d0fe21905e9f4fc3a9e7103a246fadfb4317"
+  },
+  "gpu_parity_run.log": {
+    "bytes": 2879,
+    "sha256": "2ffd14e962cc9cded6dd87f7da8cb1619c848c5069f941c5ca82d55fe8b35eb9"
+  },
+  "parity.json": {
+    "bytes": 8721,
+    "sha256": "83d9d3217ff761e4a30060d51487f9e6a782c212c75c064537b53d69b6b8b6b6"
+  }
+}

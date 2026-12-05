@@ -1,0 +1,106 @@
+{
+  "bench/bench_e2e.log": {
+    "bytes": 2528,
+    "sha256": "17b72c0bcf59bd446abe95541b62b97c421372adc435aaa9148abf3154f0ebd0"
+  },
+  "bench/bench_queue.log": {
+    "bytes": 1747,
+    "sha256": "1893e9dcb19a811c6bb1f6cac26c367849d69d199000ab7ea212a405ef9e5768"
+  },
+  "bench/bench_step.log": {
+    "bytes": 1287,
+    "sha256": "ed7e4f06e93aac4126a29e931ffa1322c8ec0f3a08e44e2f3dd1ff2b2a999a51"
+  },
+  "bench/e2e.json": {
+    "bytes": 30105,
+    "sha256": "e24e063c34853d286f7fc031a681e2f8993071a266ca9ffed643c2ef41d74543"
+  },
+  "bench/parity.json": {
+    "bytes": 3256,
+    "sha256": "7caaebb26a7f06809ba0c70e3ef01b6c1b0546a4ab84d8eb1eb757a27792073a"
+  },
+  "bench/queue.json": {
+    "bytes": 1792,
+    "sha256": "bde9f14e9a54937ce1c73b3c10a7129e8e7f4b2b7a3042f15cb92db4fe4dba86"
+  },
+  "bench/run.json": {
+    "bytes": 827,
+    "sha256": "210c93cde3df437f31bb4ddcaee87bdc25acfd6d0d457670ce86a327ea19dfc3"
+  },
+  "bench/rung-0-comparison.png": {
+    "bytes": 1428190,
+    "sha256": "cc2458c8c487465d7348c4fd1fa625eb384f9ff99a838af068e37682f60c0d4e"
+  },
+  "bench/rung-0.mp4": {
+    "bytes": 28128,
+    "sha256": "c278b616d961989bfbb51065ceea841137446e2731c4e08b9e29d71d9b19f00d"
+  },
+  "bench/rung-2-comparison.png": {
+    "bytes": 1431083,
+    "sha256": "02ce318a702bb2f97c3a38952c74f64a501bc67bef96addd2215dd3395502d8f"
+  },
+  "bench/rung-2.mp4": {
+    "bytes": 26859,
+    "sha256": "0dc90867bf3ee10c6cc8d145c1dfaf1937e1a0fd7c5bce66101ec60519d8c23a"
+  },
+  "bench/rung-3-comparison.png": {
+    "bytes": 1429362,
+    "sha256": "ffc8cccdbaa110934fa18763c42cc47201d69a9261450926040becc266804d20"
+  },
+  "bench/rung-3.mp4": {
+    "bytes": 27583,
+    "sha256": "4176215c7d1c7d1038ec5ee9c6b0c128806ae97729a5a35892eea4a1699a27a1"
+  },
+  "bench/rung-5-comparison.png": {
+    "bytes": 1429630,
+    "sha256": "5234b694a8ff931350bfbfbbff9412296064e4cab52046e3a3309731391e40e1"
+  },
+  "bench/rung-5.mp4": {
+    "bytes": 27520,
+    "sha256": "1f06f1510e60df221853d03da13bdea71892c77dfd4f636a4607f786c3e8d7f3"
+  },
+  "bench/rung-6-comparison.png": {
+    "bytes": 1429630,
+    "sha256": "5234b694a8ff931350bfbfbbff9412296064e4cab52046e3a3309731391e40e1"
+  },
+  "bench/rung-6.mp4": {
+    "bytes": 27520,
+    "sha256": "1f06f1510e60df221853d03da13bdea71892c77dfd4f636a4607f786c3e8d7f3"
+  },
+  "bench/rung-7-comparison.png": {
+    "bytes": 1430972,
+    "sha256": "062e61fff7529863732ae0ecf028e05eb5e46105e38724b2021f47c317fa53b1"
+  },
+  "bench/rung-7.mp4": {
+    "bytes": 26136,
+    "sha256": "782725eca5826dedf952a91008858c4a859ed89af0a6bcfb17d09b42908ed84e"
+  },
+  "bench/rung-8-comparison.png": {
+    "bytes": 1428246,
+    "sha256": "8b142c1b00e89ad60e74803ace00cbbc24d0e9860fd511c23f42aa1370341924"
+  },
+  "bench/rung-8.mp4": {
+    "bytes": 26497,
+    "sha256": "c2e87aae8d4dbff543cf74296f09606851c7f39873c763d07a66189e044a090a"
+  },
+  "bench/step.json": {
+    "bytes": 5095,
+    "sha256": "1f06702d9dc96083296049462081f592243ffedaca1948b16502d17d124c3bab"
+  },
+  "bench/test_triton_gpu.log": {
+    "bytes": 755,
+    "sha256": "98702ee6f4f1844b761d1e47d4326af6054420044de619d316053e831a2638ad"
+  },
+  "bench/verify_parity.log": {
+    "bytes": 2155,
+    "sha256": "4847374aa3bc29b50358e17de43c080144f19fd0d0346b80e9c3f03b140add88"
+  },
+  "env_info.json": {
+    "bytes": 533,
+    "sha256": "8fa01e70193260518a4154a72655194e4b3564a4d943a6cdc4892bc5fa8df47b"
+  },
+  "gpu_run.log": {
+    "bytes": 11316,
+    "sha256": "59b1c7fb78822170aa3175ebd4fb7cb048efe7c905e4a5c34939b92338e33a69"
+  }
+}

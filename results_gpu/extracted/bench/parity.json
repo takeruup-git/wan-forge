@@ -1,0 +1,122 @@
+{
+  "kernels_fp32_max_abs": {
+    "adaln": 1.9073486328125e-06,
+    "rms": 9.5367431640625e-07,
+    "gate": 0.0,
+    "rope": 0.0
+  },
+  "kernels_bf16_max_abs": {
+    "adaln": 0.0,
+    "rms": 0.0,
+    "gate": 0.0,
+    "rope": 0.0
+  },
+  "fp8_linear_check": {
+    "skipped": true,
+    "reason": "Requires CUDA sm_89+"
+  },
+  "rungs": {
+    "0": {
+      "max_abs_diff": 0.40625,
+      "mean_abs_diff": 0.06202732647458712,
+      "rel_l2_diff": 0.08880290389060974,
+      "cosine_sim": 0.996058464050293,
+      "cases": [
+        {
+          "timestep": 100.0,
+          "max_abs_diff": 0.40625,
+          "mean_abs_diff": 0.06596969813108444,
+          "rel_l2_diff": 0.08880290389060974,
+          "cosine_sim": 0.996058464050293,
+          "single_pass_cosine_sim": 0.9997941255569458
+        },
+        {
+          "timestep": 500.0,
+          "max_abs_diff": 0.3984375,
+          "mean_abs_diff": 0.06066492572426796,
+          "rel_l2_diff": 0.0823606476187706,
+          "cosine_sim": 0.9966095685958862,
+          "single_pass_cosine_sim": 0.9997885227203369
+        },
+        {
+          "timestep": 900.0,
+          "max_abs_diff": 0.3515625,
+          "mean_abs_diff": 0.059447355568408966,
+          "rel_l2_diff": 0.07652885466814041,
+          "cosine_sim": 0.9970725178718567,
+          "single_pass_cosine_sim": 0.9998254776000977
+        }
+      ],
+      "backend": "bf16",
+      "triton_active": false,
+      "fp8_linear_count": 0
+    },
+    "1": {
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "rel_l2_diff": 0.0,
+      "cosine_sim": 1.0,
+      "cases": [
+        {
+          "timestep": 100.0,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "rel_l2_diff": 0.0,
+          "cosine_sim": 1.0
+        },
+        {
+          "timestep": 500.0,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "rel_l2_diff": 0.0,
+          "cosine_sim": 1.0000001192092896
+        },
+        {
+          "timestep": 900.0,
+          "max_abs_diff": 0.0,
+          "mean_abs_diff": 0.0,
+          "rel_l2_diff": 0.0,
+          "cosine_sim": 1.0
+        }
+      ],
+      "backend": "bf16",
+      "triton_active": false,
+      "fp8_linear_count": 0
+    },
+    "2": {
+      "max_abs_diff": 0.328125,
+      "mean_abs_diff": 0.05370253697037697,
+      "rel_l2_diff": 0.07631304860115051,
+      "cosine_sim": 0.9970881938934326,
+      "cases": [
+        {
+          "timestep": 100.0,
+          "max_abs_diff": 0.328125,
+          "mean_abs_diff": 0.056683480739593506,
+          "rel_l2_diff": 0.07631304860115051,
+          "cosine_sim": 0.9970881938934326
+        },
+        {
+          "timestep": 500.0,
+          "max_abs_diff": 0.3251953125,
+          "mean_abs_diff": 0.05219152197241783,
+          "rel_l2_diff": 0.07082708179950714,
+          "cosine_sim": 0.9974924325942993
+        },
+        {
+          "timestep": 900.0,
+          "max_abs_diff": 0.328125,
+          "mean_abs_diff": 0.05223260819911957,
+          "rel_l2_diff": 0.06721211969852448,
+          "cosine_sim": 0.9977414011955261
+        }
+      ],
+      "backend": "bf16",
+      "triton_active": false,
+      "fp8_linear_count": 0
+    }
+  },
+  "dtype_match_count": 825,
+  "dtype_total_keys": 825,
+  "dtype_mismatches": {}
+}

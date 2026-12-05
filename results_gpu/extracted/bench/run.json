@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-04T02:09:50.726457+00:00",
+  "arguments": {
+    "source": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+    "out": "/content/wan_forge_results/bench",
+    "steps": "20",
+    "height": "320",
+    "width": "512",
+    "frames": "17",
+    "seed": "42",
+    "warmup": "1",
+    "repeat": "5",
+    "threshold": "0.04"
+  },
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "triton": "3.8.0",
+  "diffusers": "0.43.0",
+  "transformers": "5.24.0",
+  "device": "NVIDIA A100-SXM4-40GB",
+  "capability": [
+    8,
+    0
+  ],
+  "vram_gb": 42.41,
+  "git_provenance": "599ce8ae1829f573509981bb299e1a7e30c82882\nrung-00-wan-scratch\nrung-01-sdpa-packed-qkv\nrung-02-cfg-batch-kv-cache\nrung-03-triton-fused-ops\nrung-04-inductor-compile\nrung-05-cuda-graphs\nrung-06-fp8-tensorcore\nrung-07-teacache\nrung-08-full-overlap-vae"
+}

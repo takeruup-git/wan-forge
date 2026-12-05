@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-04T02:26:52Z",
+  "torch": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "triton": "3.8.0",
+  "gpu_name": "NVIDIA L4",
+  "compute_capability": [
+    8,
+    9
+  ],
+  "vram_gb": 23.66,
+  "local_git_provenance": "16ce4f37bba8a2bc90eb313a9fba1676b9e086c2\nrung-00-wan-scratch\nrung-01-sdpa-packed-qkv\nrung-02-cfg-batch-kv-cache\nrung-03-triton-fused-ops\nrung-04-inductor-compile\nrung-05-cuda-graphs\nrung-06-fp8-tensorcore\nrung-07-teacache\nrung-08-full-overlap-vae"
+}

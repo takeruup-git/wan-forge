@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.16, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content/wan_forge
+configfile: pyproject.toml
+plugins: langsmith-0.16.1, typeguard-4.6.1, platformdirs-4.14.8, anyio-4.16.0
+collecting ... collected 4 items
+
+tests/test_triton_gpu.py::test_kernels_fp32 PASSED                       [ 25%]
+tests/test_triton_gpu.py::test_kernels_bf16 PASSED                       [ 50%]
+tests/test_triton_gpu.py::test_fp8_linear SKIPPED (CUDA sm_89+ requi...) [ 75%]
+tests/test_triton_gpu.py::test_kernel_input_validation PASSED            [100%]
+
+========================= 3 passed, 1 skipped in 5.03s =========================
